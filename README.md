@@ -75,6 +75,7 @@ AMBA-APB-SystemVerilog-Verification/
 ├── test.sv
 ├── top.sv
 ├── run.do
-├── apb_waveform_full.png
-└── apb_waveform_zoom.png
+├── apb_waveform_full.PNG
+└── apb_waveform_zoom.PNG
+
 ```
