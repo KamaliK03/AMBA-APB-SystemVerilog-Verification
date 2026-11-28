@@ -26,10 +26,10 @@ The verification environment is built using modular SystemVerilog classes commun
 ## Simulation Waveforms
 
 ### Full 90-Transaction Verification Run (`0 ns` to `4605 ns`)
-![AMBA-APB Full Simulation Waveform](./apb_waveform_full.png)
+![AMBA-APB Full Simulation Waveform](./apb_waveform_full.PNG)
 
 ### Protocol Handshake Detail (`SETUP` & `ACCESS` Phases)
-![AMBA-APB Zoomed Handshake Waveform](./apb_waveform_zoom.png)
+![AMBA-APB Zoomed Handshake Waveform](./apb_waveform_zoom.PNG)
 
 ## Verification Results Summary
 
